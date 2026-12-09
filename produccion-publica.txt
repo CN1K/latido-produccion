@@ -20,6 +20,7 @@
 # internet: si respondieran, el problema sería justo el contrario.
 #
 # Actualizada el 2026-08-19 desde los routers vivos del servidor.
+anakai.efactu.eu
 api-loyalhub.efactu.eu
 api.comunidad.efactu.eu
 api.cromos.efactu.eu
